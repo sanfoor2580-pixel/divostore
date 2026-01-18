@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Store</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f4; }
+        header { background: #333; color: white; text-align: center; padding: 1rem; }
+        .products { display: flex; flex-wrap: wrap; justify-content: center; padding: 2rem; }
+        .product { background: white; margin: 1rem; padding: 1rem; width: 300px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .product img { width: 100%; height: 200px; object-fit: cover; }
+        button { background: #28a745; color: white; border: none; padding: 0.5rem; cursor: pointer; }
+        button:hover { background: #218838; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Store</h1>
+        <p>Sell your awesome stuff here!</p>
+    </header>
+    <section class="products">
+        <div class="product">
+            <img src="https://via.placeholder.com/300x200" alt="Product 1">
+            <h2>Product 1</h2>
+            <p>Description: This is a great item.</p>
+            <p>Price: $19.99</p>
+            <button onclick="alert('Added to cart!')">Add to Cart</button>
+        </div>
+        <!-- Add more products here -->
+    </section>
+    <script>
+        // Basic cart simulation (expand with JS libraries like React for real functionality)
+        let cart = [];
+        function addToCart(product) {
+            cart.push(product);
+            alert('Item added!');
+        }
+    </script>
+</body>
+</html>
